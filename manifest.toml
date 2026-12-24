@@ -7,7 +7,7 @@ name = "Roundcube"
 description.en = "Web interface to check your mailbox"
 description.fr = "Interface web pour consulter votre boîte mail"
 
-version = "1.7.7~ynh1"
+version = "1.7.7~ynh2"
 
 maintainers = []
 
