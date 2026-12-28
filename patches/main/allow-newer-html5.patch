@@ -1,0 +1,15 @@
+Accept newer masterminds/html5 versions: 2.9.0 is blocked by Composer because of security advisories (fixed in 2.12.0)
+Backport of https://github.com/roundcube/roundcubemail/commit/3076ff3c544d03825062d0f08359b76ef8ffbf55
+To be removed with the next Roundcube release
+
+--- a/composer.json
++++ b/composer.json
+@@ -8,7 +8,7 @@
+         "guzzlehttp/guzzle": "^7.10.0",
+         "guzzlehttp/promises": "^2.0",
+         "league/commonmark": "^2.7",
+-        "masterminds/html5": "~2.9.0",
++        "masterminds/html5": "^2.9",
+         "mlocati/ip-lib": "^1.22.0",
+         "pear/auth_sasl": "~1.2.0",
+         "pear/crypt_gpg": "~1.7.0",
