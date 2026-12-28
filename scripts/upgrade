@@ -37,6 +37,7 @@ fi
 
 timezone=$(timedatectl show --value --property=Timezone)
 
+ynh_composer_exec clear-cache
 
 if ynh_app_upgrading_from_version_before 1.7.2~ynh1; then
 	ynh_composer_exec remove sblaisot/automatic_addressbook
@@ -173,6 +174,8 @@ pushd "$install_dir"
     # Updating core
     ynh_hide_warnings env COMPOSER_ALLOW_SUPERUSER=1 COMPOSER_HOME=$install_dir/.composer "php$php_version" ./bin/update.sh --version=$oldversion -y
 popd
+
+ynh_composer_exec clear-cache
 
 #=================================================
 # (RE)ADD DATABASE CLEANUP SERVICE
